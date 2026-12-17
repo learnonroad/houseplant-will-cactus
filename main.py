@@ -7,7 +7,10 @@ sends after a week without water, to entry.txt in the output directory.
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "Day seven without water: I have updated my will, and the cactus gets my sunlight."
+COMPLAINT = "Day seven without water: I have updated my will, "
+BEQUEST = "and the cactus gets my sunlight."
+
+ENTRY_TEXT = COMPLAINT + BEQUEST
 
 
 def main() -> None:
